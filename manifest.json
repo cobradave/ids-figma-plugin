@@ -1,6 +1,6 @@
 {
-  "name": "Your Plugin Name",
-  "id": "your-plugin-id",
+  "name": "Rename Frames From Largest Text",
+  "id": "rename-frames-from-largest-text",
   "api": "1.0.0",
   "main": "code.js",
   "editorType": ["figma"]
